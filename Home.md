@@ -14,6 +14,7 @@ But you can install your own JDK 8, Apache Maven 3.6 and GraalVM 19.1 applicatio
 * docker and docker-compose, donct forget post installation
 
 `$sudo addgroup --system docker`
+
 `$sudo adduser $USER docker $newgrp docker`
 
 # Micronaut version
