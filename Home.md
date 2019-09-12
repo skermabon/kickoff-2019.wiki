@@ -17,6 +17,9 @@ But you can install your own JDK 8, Apache Maven 3.6 and GraalVM 19.1 applicatio
 
 `$sudo adduser $USER docker $newgrp docker`
 
+* MongoDB
+* Postman to test API
+
 # Micronaut version
 
 The [Create Project Page](https://github.com/skermabon/kickoff-2019/wiki/Micronaut---Create-Project) describe how I create this project, and all you need to do the same project.
