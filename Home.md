@@ -11,6 +11,10 @@ For Java (JDK), Apache Maven and GraalVM I use [SDKMAN](https://sdkman.io/) to i
 
 But you can install your own JDK 8, Apache Maven 3.6 and GraalVM 19.1 application.
 
+* docker and docker-compose, donct forget post installation
+`$sudo addgroup --system docker`
+`$sudo adduser $USER docker $newgrp docker`
+
 # Micronaut version
 
 The Create project describe how I create this project, and all you need to do the same project.
