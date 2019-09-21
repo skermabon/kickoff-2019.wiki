@@ -1,15 +1,16 @@
 How I create this project backend with micronaut.
 
-# Needed
-* JDK 8
-* Apache Maven 3.6
+# Step 0 : Needed
+* [SDKMan](https://sdkman.io/) 
+* Use SDKMan to install a JDK 8, or use your own JDK 8.
+* Use SDKMan to install a Apache Maven 3.6 ( sdk install maven:3.6.2) , or use your own Maven 3.6.
 * GraalVM 19.1
 
-# Install Micronaut
+# Step 1 : Install Micronaut
 
 I install micronaut with SDKMAN: `sdk install micronaut 1.2.0`
 
-# Create project
+# Step 2 : Create project
 
 I create the Micronaut project (only maven modules that are microservice, not non microservice modules)
 
