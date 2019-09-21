@@ -15,7 +15,7 @@ I install micronaut with SDKMAN: `sdk install micronaut 1.2.0`
 
 I create the Micronaut project (only maven modules that are microservice, not non microservice modules), on an empty directory.
 
-`mn create-federation -b=maven -l=java -s=org.talend.kickoff.mn.api.api,org.talend.kickoff.mn.person.person,org.talend.kickoff.mn.comicbook.comicbook -x backend`
+`mn create-federation -b=maven -l=java -s=org.talend.kickoff.mn.api.api,org.talend.kickoff.mn.person.person,org.talend.kickoff.mn.comicbook.comicbook -x backend --features graal-native-image`
 
 Build by Intellij or by maven: 
 * `cd backend`
