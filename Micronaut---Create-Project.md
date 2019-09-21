@@ -29,8 +29,10 @@ Build a native image with GraalVM:
 * Use GraalVM as current JVM: `sdk use java 19.2.0-grl`
 * Install the GraalVM tool, native-image, that generate native image from a jar: `gu install native-image` 
 * Create a native image: `native-image --no-server -cp target/comicbook-0.1.jar` if you have the following error:
+
 ` Error: Basic header file missing (<zlib.h>). Make sure headers are available on your system.
 Error: Use -H:+ReportExceptionStackTraces to print stacktrace of underlying exception
 Error: Image build request failed with exit status 1` 
+
 Add the library zlib: `sudo apt-get install zlib1g-dev`
 
