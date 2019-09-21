@@ -55,5 +55,6 @@ public class ComicbookController implements ComicbookOperations {
     public HttpResponse<List<Comicbook>> list() {
         return HttpResponse.noContent();
     }
+}
 ~~~~
 
