@@ -38,3 +38,19 @@ Build a native image with GraalVM:
 
 Add the library zlib: `sudo apt-get install zlib1g-dev`
 
+Now you can run the application: `./comicbook`
+
+## Step 3 : Add an endpoint
+
+Change the port use by the comicbook
+
+~~~~
+@Controller("/comicbook/v1/comicbooks")
+public class ComicbookController implements ComicbookOperations {
+
+    @Override
+    public HttpResponse<List<Comicbook>> list() {
+        return HttpResponse.noContent();
+    }
+~~~~
+
