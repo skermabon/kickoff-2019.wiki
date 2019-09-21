@@ -18,12 +18,16 @@ I create the Micronaut project (only maven modules that are microservice, not no
 `mn create-federation -b=maven -l=java -s=org.talend.kickoff.mn.api.api,org.talend.kickoff.mn.person.person,org.talend.kickoff.mn.comicbook.comicbook -x backend --features graal-native-image`
 
 Build by Intellij or by maven: 
-* `cd backend`
-* `mvn clean install`
+~~~~
+cd backend
+mvn clean install
+~~~~
 
 Run a class Application (for example the Application in maven module comicbook) or run in a shell:
-* `cd comicbook`
-* `java -jar target/comicbook-0.1.jar`
+~~~~
+cd comicbook
+java -jar target/comicbook-0.1.jar
+~~~~
 
 Build a native image with GraalVM:
 * Use GraalVM as current JVM: `sdk use java 19.2.0-grl`
