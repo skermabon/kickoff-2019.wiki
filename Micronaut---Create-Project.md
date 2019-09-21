@@ -22,6 +22,7 @@ I add a common module with Intellij.
 # Step 3 : Run a service
 
 `mvn clean install`
+
 `java -jar build/libs/hello-world-all.jar`
 
 
