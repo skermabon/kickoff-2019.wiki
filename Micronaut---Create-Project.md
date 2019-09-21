@@ -3,7 +3,7 @@ How I create this project backend with micronaut.
 # Step 0 : Needed
 * [SDKMan](https://sdkman.io/) 
 * Use SDKMan to install a JDK 8, or use your own JDK 8.
-* Use SDKMan to install a Apache Maven 3.6 ( sdk install maven:3.6.2) , or use your own Maven 3.6.
+* Use SDKMan to install a Apache Maven 3.6 ( `sdk install maven:3.6.2`) , or use your own Maven 3.6.
 * GraalVM 19.1
 
 # Step 1 : Install Micronaut
