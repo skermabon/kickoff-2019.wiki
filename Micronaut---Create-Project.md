@@ -1,6 +1,6 @@
 # Casablanca Workshop / Micronaut.
 
-## Step 0 : Needed
+## Step 0 : Requirement
 * Install [SDKMan](https://sdkman.io/)
 * Use SDKMan to install a JDK 8 (`sdk install java 8.0.222-zulu), or use your own JDK 8.
 * Use SDKMan to install a Apache Maven 3.6 ( `sdk install maven 3.6.2`) , or use your own Maven 3.6.
