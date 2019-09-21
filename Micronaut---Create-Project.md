@@ -47,7 +47,7 @@ Now you can run the application: `./comicbook`
 
 Change the port use by the comicbook
 
-~~~~
+```java
 @Controller("/comicbook/v1/comicbooks")
 public class ComicbookController implements ComicbookOperations {
 
@@ -56,5 +56,5 @@ public class ComicbookController implements ComicbookOperations {
         return HttpResponse.noContent();
     }
 }
-~~~~
+```
 
