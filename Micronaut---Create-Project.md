@@ -24,10 +24,10 @@ mvn clean install
 ~~~~
 
 Run a class Application (for example the Application in maven module comicbook) or run in a shell:
-~~~~
+```shell
 cd comicbook
 java -jar target/comicbook-0.1.jar
-~~~~
+```
 
 Build a native image with GraalVM:
 * Use GraalVM as current JVM: `sdk use java 19.2.0-grl`
