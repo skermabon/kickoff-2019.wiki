@@ -11,18 +11,14 @@
 
 I install micronaut with SDKMAN: `sdk install micronaut 1.2.0`
 
-## Step 2 : Create project
+## Step 2 : Create project and run a service
 
 I create the Micronaut project (only maven modules that are microservice, not non microservice modules), on an empty directory.
 
 `mn create-federation -b=maven -l=java -s=org.talend.kickoff.mn.api.api,org.talend.kickoff.mn.person.person,org.talend.kickoff.mn.comicbook.comicbook -x backend`
 
-I add a common module with Intellij.
+Build by Intellij or by maven `mvn clean install`
 
-## Step 3 : Run a service
-
-`mvn clean install`
-
-`java -jar build/libs/hello-world-all.jar`
+Run the class Application or run in a shell `java -jar build/libs/hello-world-all.jar`
 
 
