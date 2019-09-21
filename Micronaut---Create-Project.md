@@ -1,4 +1,4 @@
-# How I create this project backend with micronaut.
+# Casablanca Workshop / Micronaut.
 
 ## Step 0 : Needed
 * Install [SDKMan](https://sdkman.io/)
