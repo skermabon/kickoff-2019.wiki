@@ -19,6 +19,8 @@ I create the Micronaut project (only maven modules that are microservice, not no
 
 Build by Intellij or by maven `mvn clean install`
 
-Run the class Application or run in a shell `java -jar build/libs/hello-world-all.jar`
+Run a class Application (for example the Application in maven module comicbook) or run in a shell:
+* `cd backend/comicbook`
+* `java -jar build/libs/hello-world-all.jar`
 
 
