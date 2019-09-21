@@ -21,6 +21,6 @@ Build by Intellij or by maven `mvn clean install`
 
 Run a class Application (for example the Application in maven module comicbook) or run in a shell:
 * `cd backend/comicbook`
-* `java -jar build/libs/hello-world-all.jar`
+* `java -jar target/comicbook-0.1.jar`
 
 
