@@ -15,4 +15,6 @@ I create the Micronaut project (only maven modules that are microservice, not no
 
 `mn create-federation -b=maven -l=java -s=org.talend.kickoff.mn.api.api,org.talend.kickoff.mn.person.person,org.talend.kickoff.mn.comicbook.comicbook -x backend`
 
+I add a common module with Intellij.
+
 
