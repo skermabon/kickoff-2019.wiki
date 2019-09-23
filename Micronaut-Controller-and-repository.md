@@ -2,21 +2,62 @@
 
 We adding a controller, and a repository for managing Comicbook.
 
-### Add an endpoint
+### Add a Pojo
 
 ```java
-@Controller("/comicbook/v1/comicbooks")
-public class ComicbookController implements ComicbookOperations {
+public class Comicbook {
 
-    @Override
-    public HttpResponse<List<Comicbook>> list() {
-        return HttpResponse.noContent();
-    }
+    private String id;
+
+    private String name;
+
+    [...]
 }
 ```
 
 ### Add a repository
 
 ```java
+@Singleton
+public class ComicbookRepository {
 
+    public static final String COMICBOOK_COLLECTION = "comicbook";
+
+    private final MongoClient mongoClient;
+
+    public ComicbookRepository(MongoClient mongoClient) {
+        this.mongoClient = mongoClient;
+    }
+
+    public Single<List<Comicbook>> list() {
+        return Flowable.fromPublisher(getCollection().find()).toList();
+    }
+
+    private MongoCollection<Comicbook> getCollection() {
+        return mongoClient
+                .getDatabase("kickoff")
+                .getCollection(COMICBOOK_COLLECTION, Comicbook.class);
+    }
+}
 ```
+
+### Add an endpoint
+
+```java
+@Controller("/comicbook/v1/comicbooks")
+public class ComicbookController {
+
+    private ComicbookRepository comicbookRepository;
+
+    public ComicbookController(ComicbookRepository comicbookRepository) {
+        this.comicbookRepository = comicbookRepository;
+    }
+
+    @Get(value = "/", produces = MediaType.APPLICATION_JSON)
+    public HttpResponse<List<Comicbook>> list() {
+        return HttpResponse.ok(comicbookRepository.list().blockingGet());
+    }
+}
+```
+
+
