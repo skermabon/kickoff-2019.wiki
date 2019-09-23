@@ -79,4 +79,13 @@ public class ComicbookControllerTest {
     }
 }
 ```
+You can run this test by Maven or in your IDE. The test succeed.
+
+### Run your service
+
+```shell
+java -jar target/comicbook-0.1.jar
+```
+```
+
 
