@@ -49,17 +49,3 @@ Error: Image build request failed with exit status 1
 Add the library zlib: `sudo apt-get install zlib1g-dev`
 
 Now you can run the application: `./comicbook`
-
-## Step 3 : Add an endpoint
-
-```java
-@Controller("/comicbook/v1/comicbooks")
-public class ComicbookController implements ComicbookOperations {
-
-    @Override
-    public HttpResponse<List<Comicbook>> list() {
-        return HttpResponse.noContent();
-    }
-}
-```
-
