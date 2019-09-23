@@ -86,6 +86,6 @@ You can run this test by Maven or in your IDE. The test succeed.
 ```shell
 java -jar target/comicbook-0.1.jar
 ```
-```
 
+Now you can add a new endpoint like a GET of one resource (or choose POST a new resource).
 
