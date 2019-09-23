@@ -59,5 +59,24 @@ public class ComicbookController {
     }
 }
 ```
+### Test the endpoint
 
+```java
+@MicronautTest
+public class ComicbookControllerTest {
+
+    @Inject
+    EmbeddedServer server;
+
+    @Inject @Client("/comicbook/v1/comicbooks")
+    HttpClient client;
+
+    @Test 
+    void emptyList() throws Exception {
+        String retrieve = client.toBlocking().retrieve(HttpRequest.GET(""), String.class);
+        assertNotNull(retrieve);
+        assertEquals("[]", retrieve);
+    }
+}
+```
 
