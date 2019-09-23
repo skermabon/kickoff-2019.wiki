@@ -6,7 +6,7 @@
 * Use SDKMan to install a Apache Maven 3.6 ( `sdk install maven 3.6.2`) , or use your own Maven 3.6.
 * Use SDKMan to install GraalVM 19.1 (`sdk install java 19.2.0-grl`)
 * Git, Intellij or another IDE, Postman or other tools to test API.
-* A mongo database (installed or in a docker image).
+* A Mongodb (installed or in a docker image) with an access.
 
 ## Step 1 : Install Micronaut
 
