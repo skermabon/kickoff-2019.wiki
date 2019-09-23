@@ -1,5 +1,7 @@
 ## Step 3 - Controller and repository
 
+We adding a controller, and a repository for managing Comicbook.
+
 ### Add an endpoint
 
 ```java
@@ -11,4 +13,10 @@ public class ComicbookController implements ComicbookOperations {
         return HttpResponse.noContent();
     }
 }
+```
+
+### Add a repository
+
+```java
+
 ```
