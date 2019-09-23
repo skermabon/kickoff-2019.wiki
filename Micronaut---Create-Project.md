@@ -5,7 +5,7 @@
 * Use SDKMan to install a JDK 8 (`sdk install java 8.0.222-zulu), or use your own JDK 8.
 * Use SDKMan to install a Apache Maven 3.6 ( `sdk install maven 3.6.2`) , or use your own Maven 3.6.
 * Use SDKMan to install GraalVM 19.1 (`sdk install java 19.2.0-grl`)
-* Git, Intellij or another IDE.
+* Git, Intellij or another IDE, Postman or other tools to test API.
 
 ## Step 1 : Install Micronaut
 
@@ -51,8 +51,6 @@ Add the library zlib: `sudo apt-get install zlib1g-dev`
 Now you can run the application: `./comicbook`
 
 ## Step 3 : Add an endpoint
-
-Change the port use by the comicbook
 
 ```java
 @Controller("/comicbook/v1/comicbooks")
