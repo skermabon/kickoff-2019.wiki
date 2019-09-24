@@ -15,7 +15,7 @@ If you have some errors, on late, you can clone the repository and checkout the 
 ```shell
 git clone https://github.com/skermabon/kickoff-2019.git​ 
 git checkout step2
-cd 
+cd kickoff-2019/mn
 ```
 
 Build by Intellij or by maven: 
