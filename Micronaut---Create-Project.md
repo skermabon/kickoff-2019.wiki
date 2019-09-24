@@ -10,6 +10,13 @@ mn create-federation /
 backend /
 --features graal-native-image,mongo-reactive,http-client
 ~~~~
+If you have some errors, on late, you can clone the repository and checkout the step2 branch
+
+```shell
+git clone https://github.com/skermabon/kickoff-2019.git​ 
+git checkout step2
+cd 
+```
 
 Build by Intellij or by maven: 
 ~~~~
