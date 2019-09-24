@@ -93,3 +93,10 @@ java -jar target/comicbook-0.1.jar
 
 Now you can add a new endpoint like a GET of one resource (or choose POST a new resource).
 
+### A solution
+
+Checkout the branch step3-final.
+
+```shell
+git checkout step3-final
+```
