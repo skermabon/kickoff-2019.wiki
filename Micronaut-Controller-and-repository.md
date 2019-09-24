@@ -1,6 +1,10 @@
 ## Step 3 - Controller and repository
 
-We adding a controller, and a repository for managing Comicbook.
+We adding a controller, and a repository for managing Comicbook. Checkout the step3-start branch of the project.
+
+```shell
+git checkout step3-start
+```
 
 ### Add a Pojo
 
